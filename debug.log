@@ -1,0 +1,65 @@
+[2026-09-14T12:34:26.505Z] CONSOLE[2] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged. (node:electron/js2c/renderer_init:2)
+[2026-09-14T12:34:35.629Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:34:49.972Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:71)
+[2026-09-14T12:34:49.973Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:35:32.804Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:35:34.527Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:35:36.144Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:35:37.760Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:35:39.359Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:38:56.612Z] CONSOLE[2] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged. (node:electron/js2c/renderer_init:2)
+[2026-09-14T12:39:08.676Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-14T12:39:22.431Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:71)
+[2026-09-14T12:39:22.434Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-15T08:04:01.228Z] CONSOLE[2] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged. (node:electron/js2c/renderer_init:2)
+[2026-09-15T08:04:15.188Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-15T08:04:17.419Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-15T08:04:19.301Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-15T08:04:21.212Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-15T08:04:23.138Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:52:05.998Z] CONSOLE[2] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security
+  Policy set or a policy with "unsafe-eval" enabled. This exposes users of
+  this app to unnecessary security risks.
+
+For more information and help, consult
+https://electronjs.org/docs/tutorial/security.
+This warning will not show up
+once the app is packaged. (node:electron/js2c/renderer_init:2)
+[2026-09-17T11:55:11.901Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:79)
+[2026-09-17T11:55:11.907Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:55:13.506Z] PERMISSION REQUEST: fullscreen details={"isMainFrame":true,"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html"}
+[2026-09-17T11:55:13.596Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["audio","video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:55:14.180Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":[],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:56:47.691Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:79)
+[2026-09-17T11:56:47.692Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:56:48.450Z] PERMISSION REQUEST: fullscreen details={"isMainFrame":true,"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html"}
+[2026-09-17T11:56:54.488Z] CONSOLE[3] Uncaught (in promise) InvalidStateError: Cannot close a closed AudioContext. (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/proctoring.js:355)
+[2026-09-17T11:56:56.650Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:79)
+[2026-09-17T11:56:56.652Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:56:57.074Z] PERMISSION REQUEST: fullscreen details={"isMainFrame":true,"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html"}
+[2026-09-17T11:57:25.545Z] CONSOLE[3] Uncaught (in promise) InvalidStateError: Cannot close a closed AudioContext. (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/proctoring.js:355)
+[2026-09-17T11:57:44.400Z] CONSOLE[1] [precheck] available devices: [{"kind":"audioinput","label":"Default - Microphone (USB Audio)"},{"kind":"audioinput","label":"Communications - Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone (USB Audio)"},{"kind":"audioinput","label":"Microphone Array (Realtek(R) Audio)"},{"kind":"videoinput","label":"HD Webcam (04f2:b832)"},{"kind":"audiooutput","label":"Default - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Communications - Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (USB Audio)"},{"kind":"audiooutput","label":"Speakers (Realtek(R) Audio)"}] (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/exam.js:79)
+[2026-09-17T11:57:44.401Z] PERMISSION REQUEST: media details={"isMainFrame":true,"mediaTypes":["video"],"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html","securityOrigin":"file:///"}
+[2026-09-17T11:57:44.706Z] PERMISSION REQUEST: fullscreen details={"isMainFrame":true,"requestingUrl":"file:///C:/Users/nawaf/Downloads/Training/testing-platform/index.html"}
+[2026-09-17T11:58:16.340Z] CONSOLE[3] Uncaught (in promise) InvalidStateError: Cannot close a closed AudioContext. (file:///C:/Users/nawaf/Downloads/Training/testing-platform/js/proctoring.js:355)
